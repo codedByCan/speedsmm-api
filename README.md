@@ -78,15 +78,12 @@ Yeni bir sipariş ekler.
 ```javascript
 smm.addOrder({
     service: 'service_id',
-<<<<<<< HEAD
-    data: { link: "https://www.instagram.com/p/CFQ4ZJ5nZ6e/", quantity: 100, custom: "test" }
-=======
     data: {
         link: 'https://example.com',
         quantity: 100,
-        custom: 'custom_data'
+        custom: 'custom_data',
+        ...Diğer gerekli parametreleri gönderebilirsiniz
     }
->>>>>>> f9b8dc4a6b8b3569308d2516cc86cc1306468ebb
 }).then(response => {
     console.log(response);
 }).catch(error => {
